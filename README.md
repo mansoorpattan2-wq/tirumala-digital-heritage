@@ -2,7 +2,7 @@
 
 ### ॥ श्री वेंकटेशाय नमः ॥ · శ్రీ వేంకటేశాయ నమః 🙏
 
-![Devotional artwork of Tirumala and Lord Venkateswara](assets/divine-banner.png)
+![Golden sunrise illuminating the sacred Tirumala Gopuram amid the misty Seven Hills](public/assets/intro/awakening-1280.webp)
 
 # 🪷 Tirumala Digital Heritage 🪷
 
@@ -12,12 +12,12 @@
 
 **ॐ नमो वेंकटेशाय · ఓం నమో వేంకటేశాయ**
 
-[Prayer at the Threshold](#-a-prayer-at-the-threshold) · [The Pilgrim's Path](#-the-pilgrims-path) · [Authenticity & Sources](#-authenticity-sources--reverence) · [Run Locally](#-run-locally)
+[Prayer at the Threshold](#-a-prayer-at-the-threshold) · [Sacred Darshan](#-in-the-presence--an-imagined-shrine) · [The Pilgrim's Path](#-walking-the-seven-hills--the-pilgrims-path) · [Authenticity & Sources](#-authenticity-sources--reverence) · [Run Locally](#-run-locally)
 
 ---
 
 > **Govinda! Govinda!** 🪔  
-> *Before you look at a single line of code, pause for one quiet breath. May this small corner of the web bring you stillness, gratitude, and remembrance of Lord Sri Venkateswara Swamy.*
+> *Pause for one quiet breath before reading further. May this small corner of the web bring you stillness, humility, and remembrance of Lord Sri Venkateswara Swamy.*
 
 </div>
 
@@ -31,46 +31,75 @@
 > **కౌసల్యా సుప్రజా రామ పూర్వా సంధ్యా ప్రవర్తతే ।**  
 > **ఉత్తిష్ఠ నరశార్దూల కర్తవ్యం దైవమాహ్నికమ్ ॥**
 >
-> *“Awaken, O Supreme Lord of the Seven Hills, as the gentle dawn breaks across the eastern sky. May our thoughts awaken alongside this light in humility, peace, and devotion.”*
-
----
-
-## 🙏 An Offering of Devotion
+> *“Awaken, O Supreme Lord, as the gentle dawn breaks across the eastern sky. May our thoughts awaken alongside this light in peace, gratitude, and devotion.”*
 
 Some journeys begin with a step on stone. Others begin with a silent prayer.
 
-**Tirumala Digital Heritage** is an independent devotional and cultural web experience inspired by **Lord Sri Venkateswara Swamy** and the sacred atmosphere of **Tirumala**. Built with Next.js and React, it weaves together cinematic storytelling, an artistic pilgrimage, an imagined shrine, personal prayer reflection, and educational explorations of temple heritage.
+**Tirumala Digital Heritage** is an independent devotional and cultural web experience inspired by **Lord Sri Venkateswara Swamy** and the sacred atmosphere of **Tirumala**. Built with Next.js and React, it weaves together a diya-lit awakening, an artistic pilgrimage through the Seven Hills, an imagined shrine for quiet reflection, personal sankalpa prayer, seven Sacred Sevas, and sourced heritage guides.
 
-This project can **never** replace stepping onto the Seven Hills or receiving darshan in person. Rather, it is offered as a quiet digital lamp — a space to pause, reflect, and feel close to Tirumala from anywhere in the world.
-
-> *Close your eyes for a breath. Let the hurry of the day soften. Remember His grace with gratitude.*
->
-> **“ఏడుకొండలవాడా… వెంకటరమణా… గోవిందా! గోవిందా!”**
+This digital tribute can **never** replace climbing the sacred hills or receiving darshan in person. It is offered simply as a quiet lamp — a place to pause, remember, and feel close to Tirumala wherever you are.
 
 ---
 
-## ⛰️ The Pilgrim's Path
+## 🙏 In the Presence · An Imagined Shrine
 
-Each route in the experience is shaped like a step on a sacred journey, moving gently from outer awakening to inner stillness:
+<div align="center">
+  <img src="public/assets/devotional/venkateswara-shrine-1024.webp" alt="Devotional portrait of Lord Sri Venkateswara Swamy framed by golden lamps and flower garlands" width="45%" />
+  &nbsp;&nbsp;
+  <img src="public/assets/devotional/venkateswara-twilight-1024.webp" alt="Devotional portrait of Lord Sri Venkateswara Swamy at twilight with illuminated temple gopuram behind" width="45%" />
+  <br />
+  <sub><em>Supplied devotional artwork from the imagined shrine experience (<code>/darshan</code>) — offered with reverence, not photographs of the actual Tirumala sanctum.</em></sub>
+</div>
+
+<br />
+
+> *Close your eyes for a breath. Let the noise of the day soften. Remember His grace with gratitude.*
+>
+> **“ఏడుకొండలవాడా… వెంకటరమణా… గోవిందా! గోవిందా!”**  
+> *“Lord of the Seven Hills… Venkataramana… Govinda! Govinda!”*
+
+---
+
+## ⛰️ Walking the Seven Hills — The Pilgrim's Path
+
+<div align="center">
+  <img src="public/assets/tirumala/01-seven-hills-dawn-1280.webp" alt="Artistic depiction of pilgrims walking at dawn toward the foothills of Tirumala" width="46%" />
+  &nbsp;&nbsp;
+  <img src="public/assets/tirumala/05-pushkarini-1280.webp" alt="Artistic depiction of calm reflective waters at Swami Pushkarini in Tirumala" width="46%" />
+  <br />
+  <sub><em>Scenes from the artistic pilgrimage (<code>/journey</code>): dawn at the foothills and calm reflection by Swami Pushkarini.</em></sub>
+</div>
+
+<br />
+
+Every route in this project moves gently like a pilgrimage — from outer awakening to inner prayer:
 
 | Step | Sacred Experience | Route | What Awaits You |
 | :--- | :--- | :--- | :--- |
 | **01** | 🪔 **Cinematic Awakening** | `/` | Enter through a diya-lit portal reveal with loading lamps, optional sound, and session-aware replay or skip. |
-| **02** | 🏞️ **The Artistic Pilgrimage** | `/journey` | Follow seven core pilgrimage chapters — from dawn at the foothills to dusk at the exterior threshold — plus an optional eighth festival procession chapter, with scroll/keyboard navigation, reduced-motion support, and local resume. |
-| **03** | 🙏 **In the Presence · Imagined Shrine** | `/darshan` | Step before opening shrine doors into an imagined sanctum with devotional portraits, warm lamplight, incense, symbolic harathi, Stotram, and Veyi Namala Vada accompaniment. |
-| **04** | 🌺 **Personal Virtual Prayer · Sankalpa** | `/sankalpa` | Offer a quiet guided reflection inside the imagined shrine with multilingual text, optional browser voice, editable details, and symbolic flower offerings. |
-| **05** | 🕉️ **The Seven Sacred Sevas** | `/sevas`, `/sevas/suprabhatam` | Explore seven devotional traditions, including the five-chapter Suprabhatam awakening and six interactive scenes with original synthesized ambience. |
-| **06** | 🛕 **Living Heritage & Architecture** | `/heritage`, `/architecture` | Discover the traditions, cultural legacy, gopurams, and vimanam craftsmanship of Tirumala. |
-| **07** | 🎊 **Festivals & Visual Gallery** | `/festivals`, `/gallery` | Celebrate sacred festivals and explore visual tributes to the holy hills and shrine portraits. |
-| **08** | 🧭 **Language, Pilgrim Guide & Notes** | `/guide`, `/pilgrim-guide`, `/about` | Read heritage guides, practical information, links to official TTD services, and full project sources & credits. |
+| **02** | 🏞️ **The Artistic Pilgrimage** | `/journey` | Travel seven core artistic chapters from dawn at the foothills to dusk at the exterior threshold, plus an optional eighth festival procession chapter — with scroll/keyboard navigation, reduced-motion support, and local resume. |
+| **03** | 🙏 **In the Presence · Imagined Shrine** | `/darshan` | Step through opening shrine doors into an imagined sanctum with devotional portraits, warm lamplight, incense, symbolic harathi, Stotram, and Veyi Namala Vada accompaniment. |
+| **04** | 🌺 **Personal Virtual Prayer · Sankalpa** | `/sankalpa` | Offer a guided virtual reflection inside the imagined shrine with multilingual text, optional browser voice, editable details, and symbolic flower offerings. |
+| **05** | 🕉️ **The Seven Sacred Sevas** | `/sevas`, `/sevas/suprabhatam` | Explore seven devotional introductions, including a dedicated five-chapter *Suprabhatam* experience and six interactive scenes with original synthesized ambience. |
+| **06** | 🛕 **Living Heritage & Architecture** | `/heritage`, `/architecture` | Learn the living traditions of Tirumala and the language of gopurams and vimanams written in stone. |
+| **07** | 🎊 **Festivals & Visual Gallery** | `/festivals`, `/gallery` | Discover sacred celebrations and revisit the shrine portraits and visual tributes to the holy hills. |
+| **08** | 🧭 **Language, Pilgrim Guide & Notes** | `/guide`, `/pilgrim-guide`, `/about` | Explore editorial language guides, practical links to official TTD pilgrim services, and full project sources & credits. |
 
 ---
 
-## 🌄 Guided by Reverence & Care
+## 🕯️ Stillness, Choice & Accessibility
 
-- **Devotion without intrusion:** Sound is always user-controlled, and every scene respects reduced-motion and reduced-data preferences.
-- **Uncluttered privacy:** Pilgrimage resume progress stays locally on your own device — no accounts, no tracking, and no external API keys required.
-- **Clear boundaries:** Every shrine, pilgrimage, sankalpa, and seva scene is clearly presented as an artistic and educational reflection, never as a live ceremony or booking service.
+<div align="center">
+  <img src="public/assets/intro/portal-1280.webp" alt="Carved stone temple doors opening gently to reveal warm golden light inside" width="84%" />
+  <br />
+  <sub><em>The awakening threshold (<code>/</code>) — designed to welcome every visitor gently, at their own pace.</em></sub>
+</div>
+
+<br />
+
+- **Audio on your terms:** Ambient cues and shrine recordings are always user-controlled, with visible sound status and effortless mute/pause.
+- **Gentle motion:** Reduced-motion and reduced-data preferences are respected across the awakening, pilgrimage, and shrine scenes.
+- **Private by design:** Resume progress is stored locally on your device only — no accounts, no tracking, and no external API keys required.
 
 ---
 
@@ -78,18 +107,17 @@ Each route in the experience is shaped like a step on a sacred journey, moving g
 
 This is an **independent educational and artistic project**, **not affiliated with, endorsed by, or operated by Tirumala Tirupati Devasthanams (TTD)**.
 
-- **Artistic & symbolic scenes:** The pilgrimage, imagined shrine, sankalpa, and seva experiences use supplied artistic illustrations, CSS/GSAP motion, and original synthesized WAV ambience cues. They are **not** official TTD photography, surveyed 3D reconstructions, verified walking maps, restricted-interior views, real ritual offerings, or booking services.
-- **Audio & image credits:** Documentary photo attributions are maintained in [`public/images/credits.json`](public/images/credits.json), and shrine audio provenance and licensing limits are documented in [`public/audio/credits.json`](public/audio/credits.json).
-- **Editorial & research notes:** Deeper background, source links, and implementation context live in [`research/RESEARCH.md`](research/RESEARCH.md), [`research/SACRED-SEVA-INTEGRATION.md`](research/SACRED-SEVA-INTEGRATION.md), and [`research/INTRO-AND-SIX-SEVAS.md`](research/INTRO-AND-SIX-SEVAS.md). Translations remain editorial drafts awaiting native-speaker review, and verified chanting/verse timestamps remain marked as pending.
-- **README artwork:** The devotional banner displayed above was generated with Microsoft Copilot as artistic tribute, not a documentary photograph.
-- **Official pilgrimage services:** For real darshan, sevas, accommodation, or official notices, please consult official TTD services linked in `/pilgrim-guide`.
+- **Symbolic & artistic interpretations:** The visual scenes, imagined shrine, sankalpa reflection, and seva experiences use supplied AI-assisted artwork, CSS/GSAP motion, and original synthesized WAV ambience cues. They are **not** official TTD photography, surveyed 3D reconstructions, verified walking routes, views of restricted interiors, real ritual offerings, or booking services.
+- **Documentary photography & audio credits:** Wikimedia Commons documentary photographs are attributed in [`public/images/credits.json`](public/images/credits.json), and shrine audio provenance and licensing limits are documented in [`public/audio/credits.json`](public/audio/credits.json).
+- **Research & pending verification:** Detailed source notes and implementation records live in [`research/RESEARCH.md`](research/RESEARCH.md), [`research/SACRED-SEVA-INTEGRATION.md`](research/SACRED-SEVA-INTEGRATION.md), and [`research/INTRO-AND-SIX-SEVAS.md`](research/INTRO-AND-SIX-SEVAS.md). Translations remain editorial drafts awaiting native-speaker review, and verified chanting/verse timestamps remain marked as pending.
+- **Official Tirumala services:** For actual darshan, sevas, accommodation, or official notices, please consult official TTD services linked in `/pilgrim-guide`.
 
 ---
 
 ## 💻 Run Locally
 
 <details>
-<summary>Expand developer setup, static build, verification checks, and repository layout</summary>
+<summary>For builders & contributors: setup, static export, verification scripts, and repository structure</summary>
 
 ### Requirements
 
@@ -116,7 +144,7 @@ npm start
 
 The production site is statically exported to `out/` (configured via `next.config.ts` and `vercel.json`).
 
-### Verification Checks
+### Checks
 
 ```sh
 npm run typecheck
@@ -135,14 +163,13 @@ node tests/sankalpa-check.mjs
 node tests/shrine-check.mjs
 ```
 
-### Repository Structure
+### Inside the Repository
 
 ```text
 app/          Next.js App Router pages & devotional routes
-assets/       README devotional banner artwork
 components/   Interactive shrine, pilgrimage, seva & UI components
 lib/          Content, pilgrimage manifests & shared utilities
-public/       Images, devotional artwork, audio & font assets
+public/       Devotional artwork, documentary photos, audio & font assets
 research/     Source notes, research & integration docs
 scripts/      Audio preparation, static-export fix & local server
 tests/        Unit tests & Chrome browser verification scripts
@@ -154,9 +181,9 @@ tests/        Unit tests & Chrome browser verification scripts
 
 ## 🌸 With Gratitude
 
-To the traditions, saints, musicians, sculptors, devotees, and caretakers who have kept Tirumala's living heritage glowing across centuries: **this humble digital offering is placed with respect.**
+To the traditions, saints, musicians, sculptors, devotees, and caretakers who keep Tirumala's living heritage glowing across generations: **this humble digital offering is placed with respect.**
 
-If this experience brings even one passing soul a moment of calm, wonder, or remembrance of the Lord of the Seven Hills, it has fulfilled its purpose.
+If this experience brings even one passing visitor a moment of calm, wonder, or remembrance of Lord Sri Venkateswara Swamy, it has fulfilled its purpose.
 
 <div align="center">
 
